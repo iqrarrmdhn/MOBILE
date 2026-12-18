@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "MobileRentalApp",
+    "slug": "mobile-rental-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Aplikasi membutuhkan akses lokasi untuk mencatat titik serah terima unit rental."
+      }
+    },
+    "android": {
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "POST_NOTIFICATIONS",
+        "VIBRATE"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Izinkan aplikasi mengakses lokasi GPS untuk serah terima barang rental."
+        }
+      ],
+      [
+        "expo-notifications"
+      ],
+      "expo-asset",
+      "expo-font"
+    ]
+  }
+}
